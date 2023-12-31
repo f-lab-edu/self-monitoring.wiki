@@ -1,4 +1,6 @@
 
+<br><br><br>
+
 # Records → 시간 기록 관련 API
 
 > records의 특정 자원을 선택하기 위해서 *id 값을 사용하는 것*이 아닌,
@@ -91,7 +93,7 @@
 	- time-block = 3    //조회 시작 지점 분 (30분)
 	- period-block = 12    //얼마나 조회 할 지
 
-----
+<br><br><br>
 
 # Report → 통계 관련 API
 
@@ -237,7 +239,7 @@
   }
 ```
 
-
+<br><br><br>
 
 # Categories → 카테고리 관련 API
 
@@ -329,7 +331,7 @@ Request Body
 
 
 
----
+<br><br><br>
 
 # User → 회원 관리 관련 API
 
